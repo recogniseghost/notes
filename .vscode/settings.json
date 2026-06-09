@@ -1,0 +1,18 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\..\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (Nova venv)": {
+      "source": "PowerShell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-NoExit",
+        "-Command",
+        "& \"${workspaceFolder}\\..\\.venv\\Scripts\\Activate.ps1\""
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (Nova venv)"
+}
